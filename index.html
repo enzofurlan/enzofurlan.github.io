@@ -1,10 +1,49 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Enzo Furlan</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enzo Furlan</title>
+  <meta name="description" content="Personal website of Enzo Furlan.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Enzo Furlan</h1>
-    <p>My personal website is under construction.</p>
+  <main>
+    <header>
+      <h1><a class="site-title" href="index.html">Enzo Furlan</a></h1>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="links.html">Links</a></li>
+          <li><a href="notes.html">Notes</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section aria-labelledby="home-title">
+      <h2 id="home-title">Home</h2>
+      <p class="intro">
+        Hi, I'm Enzo. This is my corner of the internet for projects,
+        ideas in progress, and useful links.
+      </p>
+      <p class="muted">
+        Simple on purpose, easy to keep alive, and ready to grow.
+      </p>
+    </section>
+
+    <section aria-labelledby="latest-title">
+      <h2 id="latest-title">Latest</h2>
+      <ul class="notes">
+        <li class="note">
+          <time datetime="2026-07-18">Jul 18, 2026</time>
+          <a href="notes.html">New site is live.</a>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Enzo Furlan.</p>
+    </footer>
+  </main>
 </body>
 </html>
